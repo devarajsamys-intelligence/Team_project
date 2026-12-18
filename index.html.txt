@@ -10,5 +10,8 @@
     <h2>GitHub Practical Project</h2>
     <p>My First GitHub Project</p>
     <p>This line is created by Kanishkar</p>
+<p>Artificial Intelligence is transforming the education system around the world. It helps students learn new concepts, understand difficult subjects, and improve their academic performance. AI-powered tools can provide personalized learning experiences based on each student's learning speed and ability.
+
+Teachers can use artificial intelligence to prepare lessons, evaluate student performance, and reduce repetitive work. AI chatbots can answer students' questions and provide explanations at any time. Machine learning technologies can also identify areas where students need additional support.</p>
 </body>
 </html>
