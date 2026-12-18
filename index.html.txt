@@ -4,11 +4,47 @@
 <head>
     <title>Student Management</title>
 </head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            text-align: center;
+            padding: 50px;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            max-width: 600px;
+            margin: auto;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #1a237e;
+        }
+        h2 {
+            color: #00838f;
+        }
+        p {
+            color: #444;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+    </style>
 <body>
     <h1>Welcome to Student Management System</h1>
-<p> changes made by hariharan</p>
     <h2>GitHub Practical Project</h2>
-    <p>My First GitHub Project</p>
-    <p>This line is created by Kanishkar</p>
+    <p>My First GitHub Project</p> 
+ <div class="container">
+        <h1>Welcome to Student Management System</h1>
+
+        <p> Designed and developed with dedication by Hariharan.</p>
+
+        <h2>GitHub Practical Project</h2>
+
+        <p>Explore my journey of learning, coding, and building innovative projects with GitHub.</p>
+
+        <p>Proudly created by Kanishkar – Turning ideas into reality through technology!</p>
+    </div>
 </body>
 </html>
