@@ -10,5 +10,12 @@
     <h2>GitHub Practical Project</h2>
     <p>My First GitHub Project</p>
     <p>This line is created by Kanishkar</p>
+
+<h2>Project Team Sigma coders </h2>
+    <p>Team Member 1: Gurusamy</p>
+    <p>Team Member 2: Doni prethish</p>
+
 </body>
 </html>
+
+    
