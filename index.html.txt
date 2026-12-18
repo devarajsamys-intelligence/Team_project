@@ -2,13 +2,13 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Student Management</title>
+    <title>Student table details</title>
 </head>
 <body>
-    <h1>Welcome to Student Management System</h1>
-<p> changes made by hariharan</p>
+    <h1>Welcome to Student table details</h1>
+<p> changes made by keerthana</p>
     <h2>GitHub Practical Project</h2>
     <p>My First GitHub Project</p>
-    <p>This line is created by Kanishkar</p>
+    <p>This line is created by Kavi priya</p>
 </body>
 </html>
