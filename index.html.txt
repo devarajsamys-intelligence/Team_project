@@ -8,6 +8,8 @@
     <h1>Welcome to Student Management System</h1>
 <p> changes made by hariharan</p>
     <h2>GitHub Practical Project</h2>
+    <p>My first project in github</p>
+    <p>This line created by GIRINATH
     <p>My First GitHub Project</p>
     <p>This line is created by Kanishkar</p>
 </body>
