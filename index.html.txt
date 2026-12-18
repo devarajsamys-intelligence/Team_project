@@ -5,8 +5,9 @@
     <title>Student Management</title>
 </head>
 <body>
-    <h1>Welcome to Student Management System</h1>
+    <h1>Welcome to CC6 lAB</h1>
 <p> changes made by hariharan</p>
+ <h2>this is the updated heading</h2>
     <h2>GitHub Practical Project</h2>
     <p>this is My First GitHub Project</p>
     <p>This line is created by Kavin MD</p>
