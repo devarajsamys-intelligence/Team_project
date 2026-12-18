@@ -6,6 +6,7 @@
 </head>
 <body>
     <h1>Welcome to Student Management System</h1>
+<h3> The changes in this are made by the students.</h3>
 <p> changes made by hariharan</p>
     <h2>GitHub Practical Project</h2>
     <p>My First GitHub Project</p>
